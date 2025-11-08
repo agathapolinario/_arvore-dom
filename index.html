@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores e Arvore Dom</title>
+</head>
+
+<body>
+    <h1> Iniciando estudos DOM</h1>
+    <p> Aqui vai o resultado</p>
+    <p> Apredendo o dom em <strong>js</strong></p>
+    <button id="botao"> Clique em mim</button>
+    <script>
+        /*aqui eu criei a variavel qur vai acessar o body*/
+        let corpo = document.body
+        corpo.style.background = "purple"
+        // mudando o h1
+        let titulo = document.body.getElementsByTagName('h1')[0];
+        titulo.innerText = ' Árvore Dom'
+        titulo.style.background = "white"
+        // mudar diferentes paragrafos com diferentes let´s
+        let texto = document.body.getElementsByTagName('p')[0];
+        texto.style.color = 'yellow'
+        let texto2 = document.body.getElementsByTagName('p')[1];
+        texto2.innerHTML = 'Aqui vai aparecer no alerta';
+        alert(texto2.innerHTML); //dessa maneira mostra o que esta escrito no html
+        // escrevendo na tela
+        let eventos = prompt(("Qual seu nome?"));
+        document.write(`Olá ${eventos}! Seja bem vindo`);
+
+
+
+
+
+
+
+
+        /* OPERADORES ATRIBUIDORES:
+            5+2 =7 ( SOMA)
+            5-2 = 3 (SUBTRAÇÃO)
+            5*2 = 10 (MULTIPLICAÇÃO)
+            5/2 = 2.5 (DIVISÃO)
+            5%2 = 1 ( O RESTO DA DIVISÃO)
+            5 ** 2 = 25 (AO QUADRADO)
+
+            OPERADORES RELACIONAIS:
+            >
+            <
+            >=
+            <=
+            ==
+            !=
+
+            LÓGICOS:
+            !
+            &&
+            ||
+            OPERADOR TERMÁRIO:
+            ?
+            :
+            TESTE, TRUE, FALSE
+
+            PRIMEIRO OS () ** /
+            SEGUNDO > < >=
+            ! && ||
+
+            */
+
+    </script>
+</body>
+
+</html>
